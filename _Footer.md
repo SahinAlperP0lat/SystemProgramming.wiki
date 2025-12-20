@@ -1,1 +1,1 @@
-[🏠 Ana Sayfaya Dön](Home)
+[🏠 Ana Sayfaya Dön](Home)   [📧 İletişim](Contact)
